@@ -1,0 +1,6 @@
+Flask
+simple-websocket-server
+SimpleWebSocketServer
+pandas
+scikit-learn
+nltk
